@@ -1,27 +1,335 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Victim Website</title>
+    <title>TechSpace | مجتمع المطورين</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background: #f3f5f9;
+            color: #1e293b;
+            line-height: 1.8;
+        }
+
+        /* Navbar */
+        header {
+            background: #111827;
+            color: white;
+            padding: 16px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: #38bdf8;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+
+        /* Main */
+        .container {
+            max-width: 900px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .article {
+            background: white;
+            border-radius: 16px;
+            padding: 35px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+        }
+
+        .category {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 4px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 29px;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+
+        .meta {
+            color: #94a3b8;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .article p {
+            color: #475569;
+            margin-bottom: 18px;
+        }
+
+        .article h2 {
+            font-size: 21px;
+            margin: 25px 0 12px;
+        }
+
+        /* Comments */
+        .comments {
+            margin-top: 35px;
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+        }
+
+        .comments-title {
+            font-size: 21px;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .comment {
+            display: flex;
+            gap: 15px;
+            padding: 20px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .avatar {
+            width: 45px;
+            height: 45px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            background: #e2e8f0;
+            display: grid;
+            place-items: center;
+            font-size: 20px;
+        }
+
+        .comment-content {
+            flex: 1;
+        }
+
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 5px;
+        }
+
+        .username {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .time {
+            color: #94a3b8;
+            font-size: 12px;
+        }
+
+        .comment p {
+            color: #475569;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .comment a {
+            display: inline-block;
+            direction: ltr;
+            text-decoration: none;
+            color: #0284c7;
+            font-size: 13px;
+            font-weight: 600;
+            background: #f0f9ff;
+            padding: 7px 13px;
+            border-radius: 7px;
+            border: 1px solid #bae6fd;
+            transition: 0.2s;
+        }
+
+        .comment a:hover {
+            background: #e0f2fe;
+            border-color: #38bdf8;
+        }
+
+        .reply {
+            color: #64748b;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #94a3b8;
+            font-size: 12px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 15px 5%;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .container {
+                margin: 20px auto;
+            }
+
+            .article, .comments {
+                padding: 22px;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>موقعي التجريبي</h1>
+    <header>
+        <div class="logo">Tech<span>Space.</span></div>
 
-    <h2>التعليقات</h2>
+        <nav>
+            <span>الرئيسية</span>
+            <span>المقالات</span>
+            <span>المجتمع</span>
+            <span>حول الموقع</span>
+        </nav>
+    </header>
 
-    <div class="comment">
-        <strong>Anonymous:</strong>
-        <p>شوف الموقع ده 😂</p>
+    <main class="container">
 
-        <a
-            href="https://adham1-dev.github.io/evil-site/"
-            target="_blank">
-            Visit Website
-        </a>
-    </div>
+        <article class="article">
+
+            <span class="category">Cyber Security</span>
+
+            <h1>هل يمكن لموقع تزوره أن يتحكم في صفحة أخرى مفتوحة عندك؟</h1>
+
+            <div class="meta">
+                بواسطة Adham Waleed · منذ ساعتين · 5 دقائق قراءة
+            </div>
+
+            <p>
+                أثناء تصفح الإنترنت، بنفتح عشرات الروابط يوميًا،
+                وبعضها بيفتح في Tab جديدة داخل المتصفح.
+            </p>
+
+            <p>
+                لكن هل فكرت قبل كده إن الموقع اللي فتحته ممكن
+                يحاول يأثر على الصفحة اللي كنت بتتصفحها قبل كده؟
+            </p>
+
+            <h2>ناقش الموضوع مع المجتمع</h2>
+
+            <p>
+                هل سبق وواجهت سلوكًا غريبًا أثناء تصفح أحد المواقع؟
+                شاركنا تجربتك في التعليقات.
+            </p>
+
+        </article>
+
+        <section class="comments">
+
+            <h2 class="comments-title">
+                التعليقات <span style="color:#94a3b8;font-size:14px;">(3)</span>
+            </h2>
+
+            <!-- Comment 1 -->
+            <div class="comment">
+                <div class="avatar">👨🏻‍💻</div>
+
+                <div class="comment-content">
+                    <div class="comment-header">
+                        <span class="username">Ahmed Mohamed</span>
+                        <span class="time">منذ 20 دقيقة</span>
+                    </div>
+
+                    <p>
+                        موضوع مهم جدًا، خصوصًا مع انتشار الروابط الخارجية.
+                    </p>
+
+                    <div class="reply">رد · إعجاب</div>
+                </div>
+            </div>
+
+            <!-- Comment 2 -->
+            <div class="comment">
+                <div class="avatar">🧑🏻</div>
+
+                <div class="comment-content">
+                    <div class="comment-header">
+                        <span class="username">Anonymous</span>
+                        <span class="time">منذ 5 دقائق</span>
+                    </div>
+
+                    <p>
+                        شوف الموقع ده 😂 جربته وكان غريب جدًا!
+                    </p>
+
+                    <a
+                        href="https://adham1-dev.github.io/evil-site/"
+                        target="_blank"
+                        rel="opener">
+                        🔗 Visit Website
+                    </a>
+
+                    <div class="reply">رد · إعجاب</div>
+                </div>
+            </div>
+
+            <!-- Comment 3 -->
+            <div class="comment">
+                <div class="avatar">👩🏻‍💻</div>
+
+                <div class="comment-content">
+                    <div class="comment-header">
+                        <span class="username">Sara Ali</span>
+                        <span class="time">منذ دقيقة</span>
+                    </div>
+
+                    <p>
+                        مستنية باقي المناقشة! 👏
+                    </p>
+
+                    <div class="reply">رد · إعجاب</div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 TechSpace. Built for developers.
+    </footer>
 
 </body>
 </html>
+
